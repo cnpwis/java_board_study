@@ -1,0 +1,6 @@
+com/example/boardstudy/repository/BoardRepository.class
+com/example/boardstudy/BoardStudyApplication.class
+com/example/boardstudy/service/BoardService.class
+com/example/boardstudy/entity/Board.class
+com/example/boardstudy/controller/BoardController.class
+com/example/boardstudy/controller/HomeController.class
