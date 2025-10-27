@@ -37,7 +37,7 @@ src/main/resources/
 │   ├── list.html              # 게시글 목록
 │   ├── detail.html            # 게시글 상세
 │   ├── write.html             # 게시글 작성
-│   └── edit.html              # 게시글 수정
+│   └── edit.html              # 게시글 수정1
 └── application.properties     # 설정 파일
 ```
 
